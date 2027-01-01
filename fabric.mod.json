@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"living_legacy","version":"1.0.0","name":"Living Legacy","environment":"*",
+"entrypoints":{"main":["legacy.LivingLegacy"]},
+"depends":{"fabricloader":">=0.20.0","minecraft":"~26.3","fabric-api":"*","java":">=25"}}
